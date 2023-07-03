@@ -185,7 +185,7 @@ Each instance has its own IP address, and that IP address can be used to provide
 A link structured like this would take you to the base Jupyter lab environment: `http://XXX.XXX.XXX.XX:8000`  
 A link structured like this would take you to the opening overview notebook page: `http://XXX.XXX.XXX.XX:8000/lab/tree/00-overview.ipynb`  
 
-Each user has the same user name (gl4u) and password (gl4u2023). **These instances are ephemeral and are not meant to ever hold anything that needs to be secure.**
+Each user has the same user name (gl4u) and password (gl4u2023). **These instances are ephemeral and are not meant to hold anything that needs to be secure.**
 
 ---
 
