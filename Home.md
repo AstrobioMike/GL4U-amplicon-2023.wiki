@@ -13,4 +13,4 @@ This wiki holds the college level training materials used to run the bootcamps f
 Click on an assay type below for further information:
 
 - RNAseq
-- [Amplicon Sequencing](#amplicon-sequencing)
+- [Amplicon Sequencing](amplicon-sequencing)
