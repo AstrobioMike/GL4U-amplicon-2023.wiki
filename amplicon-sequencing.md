@@ -90,6 +90,6 @@ jupyter lab
 
 ## GL4U amplicon sequencing bootcamps
 
-- [Summer 2023, CSULA](amplicon-CSULA-2023)
+- [Summer 2023, CSULA](GL4U-CSULA-2023-Amplicon-Sequencing-Bootcamp)
 
 ---
