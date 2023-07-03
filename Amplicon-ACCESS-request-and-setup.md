@@ -6,6 +6,7 @@
 - [Requesting an increase in allotted quotas](requesting-an-increase-in-allotted-quotas)
 - [Setting up instances](#setting-up-instances)
 - [Creating links for participants](#creating-links-for-participants)
+- [Deleting instances](#deleting-instances)
 
 ## About
 [ACCESS](https://access-ci.org/) is an NSF-funded resource that can provide cloud computing for research and educational purposes. If you are an educator that wants to run the GL4U Amplicon bootcamp for your class, this page will help walk you through the process of requesting resources and then how to utilize them. If you have any questions or hit any problems, please don't hesitate to reach out to Mike.Lee@nasa.gov for help.
@@ -238,3 +239,10 @@ This link would take you to the base Jupyter lab environment: http://XXX.XXX.XXX
 This link would take you to the opening overview page: http://XXX.XXX.XXX.XX:8000/lab/tree/00-overview.ipynb  
 
 Each user has the same user name (gl4u) and password (gl4u2023). These instances are ephemeral and are not meant to ever hold anything that needs to be secure.
+
+---
+
+## Deleting instances
+When finished, you can select multiple instances on the Instance page of Jetstream2 for the appropriate allocation, and choose to delete the instances. 
+
+Detailed Jetstream2 documentation can be found [here](https://docs.jetstream-cloud.org/ui/exo/exo/), and feel free to reach out to Mike.Lee@nasa.gov.
