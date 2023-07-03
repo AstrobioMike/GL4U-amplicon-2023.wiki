@@ -1,9 +1,12 @@
 # GL4U: Amplicon Sequencing
 
-**Page contents**
+### Page contents
 
 - [**About**](#about)
-- [
+- [**What you need to do to use these materials**](#what-you-need-to-do-to-use-these-materials)
+- [**Current GL4U amplicon sequencing materials**](#current-gl4u-amplicon-sequencing-materials)
+- [Environment setup instructions](#environment-setup-instructions)
+- [**GL4U amplicon sequencing bootcamps**](#gl4u-amplicon-sequencing-bootcamps)
 
 ## About
 
@@ -12,6 +15,12 @@ Amplicon sequencing involves the targeted amplification of specific genomic regi
 This page holds links to download the current GL4U training materials for amplicon sequencing, instructions to set up the required environments to utilize the materials, and links to bootcamps GL4U has held.
 
 ---
+
+## What you need to do to use these materials
+
+
+---
+
 
 ## Current GL4U amplicon sequencing materials
 
