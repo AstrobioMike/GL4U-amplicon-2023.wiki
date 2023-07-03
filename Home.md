@@ -10,7 +10,7 @@ This wiki holds the college level training materials used to run the bootcamps f
 
 ## Introductory materials
 
-Regardless of the specific assay type you are interested in, it will be helpful to run through some introductory materials. These include some lecture materials about NASA GeneLab and Space Biology, as well as introductory Jupyter notebooks to Unix-like environments, R, sequencing data formats and quality-control, as well as what Jupyter and notebooks are:
+Regardless of the specific assay type you are interested in, it will be helpful to run through some introductory materials. These include some lecture materials about NASA GeneLab and Space Biology, as well as introductory Jupyter notebooks to Unix-like environments, R, sequencing data formats and quality-control, as well as what Jupyter notebooks are:
 
 - Introductory lecture materials
   - ***GeneLab Space Bio Introduction (pdf)***
