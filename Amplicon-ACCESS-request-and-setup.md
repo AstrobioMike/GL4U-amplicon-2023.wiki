@@ -182,10 +182,10 @@ The instances tend to build in just a few minutes. You can see the status indica
 
 Each instance has its own IP address, and that IP address can be used to provide a link to the participants to access their own cloud-computing environment through a web-browser. The below examples are with the mock IP address "XXX.XXX.XXX.XX", so you would need to alter that for each individual IP, but this is what the links would look like:
 
-This link would take you to the base Jupyter lab environment: http://XXX.XXX.XXX.XX:8000  
-This link would take you to the opening overview page: http://XXX.XXX.XXX.XX:8000/lab/tree/00-overview.ipynb  
+A link structured like this would take you to the base Jupyter lab environment: `http://XXX.XXX.XXX.XX:8000`  
+A link structured like this would take you to the opening overview notebook page: `http://XXX.XXX.XXX.XX:8000/lab/tree/00-overview.ipynb`  
 
-Each user has the same user name (gl4u) and password (gl4u2023). These instances are ephemeral and are not meant to ever hold anything that needs to be secure.
+Each user has the same user name (gl4u) and password (gl4u2023). **These instances are ephemeral and are not meant to ever hold anything that needs to be secure.**
 
 ---
 
