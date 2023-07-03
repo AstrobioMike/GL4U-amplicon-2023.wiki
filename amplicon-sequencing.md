@@ -1,5 +1,10 @@
 # GL4U: Amplicon Sequencing
 
+**Page contents**
+
+- [**About**](#about)
+- [
+
 ## About
 
 Amplicon sequencing involves the targeted amplification of specific genomic regions. Often regions that enable delineation between different organisms are targeted. It is a common approach used in microbial ecology to try to identify which microbes are present in a system. 
