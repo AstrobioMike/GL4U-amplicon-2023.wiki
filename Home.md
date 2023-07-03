@@ -8,9 +8,20 @@ This wiki holds the college level training materials used to run the bootcamps f
 
 ---
 
+## Introductory materials
+
+Regardless of the specific assay type you are interested in, it will be helpful to run through some introductory materials. These include some lecture materials about NASA GeneLab and Space Biology, as well as introductory Jupyter notebooks to Unix-like environments, R, sequencing data formats and quality-control, as well as what Jupyter and notebooks are:
+
+- Introductory lecture materials
+  - ***GeneLab Space Bio Introduction (pdf)***
+
+- Introductory notebooks
+  - The introductory notebooks can be downloaded as a zip file by clicking ***here***.
+  - An environment to run the introductory can be created following the instructions in the assay-specific sections below, and they can also be run in this ***binder environment***.
+
 ## Assay Types
 
 Click on an assay type below for further information:
 
-- RNAseq
+- ***RNAseq***
 - [Amplicon Sequencing](amplicon-sequencing)
