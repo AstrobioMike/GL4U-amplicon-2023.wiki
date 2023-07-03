@@ -11,38 +11,40 @@ The scheduled breaks for each day are:
 - 11:30 am - 11:45 am
 - 1:00 pm - 2:00 pm
 
+> **NOTE**  
+> Lecture materials will be linked in the schedule below ahead of time, while Jupyter notebooks will be linked after we go through them together.
 
 #### <a name="10"></a> Monday, 10 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9:30 am - 10:00 am | Refreshments |
-| 10:00 am - 11:30 am | NASA Space Biology/OSDR/GeneLab Intro Lecture |
+| 10:00 am - 11:30 am | **GL4U Intro** <br> [NASA Space Biology/OSDR/GeneLab Intro Lecture (pdf)](https://figshare.com/ndownloader/files/41445585) |
 | 11:30 am - 11:45 am | Break |
-| 11:45 am - 1:00 pm | Short-read Sequencing Overview Lecture <br> Command-Line, R, Jupyter Intro Lecture |
+| 11:45 am - 1:00 pm | **GL4U Intro** <br> [Short-read Sequencing Overview Lecture (pdf)](https://figshare.com/ndownloader/files/41445588) <br> [Command-Line, R, Jupyter Intro Lecture](https://figshare.com/ndownloader/files/41445582) |
 | 1:00 pm - 2:00 pm | Lunch |
-| 2:00 pm - 3:00 pm | Intro Notebooks |
+| 2:00 pm - 3:00 pm | **GL4U Intro** <br> Intro Notebooks |
 | 3:00 pm - | Informal discussion |
 
 #### <a name="11"></a> Tuesday, 11 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9:30 am - 10:00 am | Refreshments |
-| 10:00 am - 11:30 am | Intro notebooks continued |
+| 10:00 am - 11:30 am | **GL4U Intro** <br> Intro Notebooks continued |
 | 11:30 am - 11:45 am | Break |
-| 11:45 am - 1:00 pm | Amplicon Sequencing Overview Lecture |
+| 11:45 am - 1:00 pm | **GL4U Amplicon Seq** <br> Amplicon Sequencing Overview Lecture |
 | 1:00 pm - 2:00 pm | Lunch |
-| 2:00 pm - 3:00 pm | Amplicon Sequencing Notebooks |
+| 2:00 pm - 3:00 pm | **GL4U Amplicon Seq** <br> Amplicon Sequencing Notebooks |
 | 3:00 pm - | Informal discussion |
 
 #### <a name="12"></a> Wednesday, 12 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9:30 am - 10:00 am | Refreshments |
-| 10:00 am - 11:30 am | Amplicon Sequencing Notebooks continued|
+| 10:00 am - 11:30 am | **GL4U Amplicon Seq** <br> Amplicon Sequencing Notebooks continued|
 | 11:30 am - 11:45 am | Break |
-| 11:45 am - 1:00 pm | Amplicon Sequencing Notebooks continued |
+| 11:45 am - 1:00 pm | **GL4U Amplicon Seq** <br> Amplicon Sequencing Notebooks continued |
 | 1:00 pm - 2:00 pm | Lunch |
-| 2:00 pm - 3:00 pm | Amplicon Sequencing Processing and Analysis Appendix Lecture |
+| 2:00 pm - 3:00 pm | **GL4U Amplicon Seq** <br> Amplicon Sequencing Processing and Analysis Appendix Lecture |
 | 3:00 pm - | Informal discussion |
 
 #### <a name="13"></a> Thursday, 13 July
@@ -55,4 +57,5 @@ The scheduled breaks for each day are:
 | 1:00 pm - 2:00 pm | Lunch |
 | 2:00 pm - 3:00 pm | Discussion of using ACCESS Cloud-computing Resources |
 
+---
 
