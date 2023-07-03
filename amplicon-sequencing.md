@@ -2,11 +2,11 @@
 
 ### Page contents
 
-- [**About**](#about)
-- [**What you need to do to use these materials**](#what-you-need-to-do-to-use-these-materials)
-- [**Current GL4U amplicon sequencing materials**](#current-gl4u-amplicon-sequencing-materials)
+- [About](#about)
+- [What you need to do to use these materials](#what-you-need-to-do-to-use-these-materials)
+- [Current GL4U amplicon sequencing materials](#current-gl4u-amplicon-sequencing-materials)
 - [Environment setup instructions](#environment-setup-instructions)
-- [**GL4U amplicon sequencing bootcamps**](#gl4u-amplicon-sequencing-bootcamps)
+- [GL4U amplicon sequencing bootcamps](#gl4u-amplicon-sequencing-bootcamps)
 
 ## About
 
