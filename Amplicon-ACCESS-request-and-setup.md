@@ -8,12 +8,16 @@
 - [Creating links for participants](#creating-links-for-participants)
 - [Deleting instances](#deleting-instances)
 
+---
+
 ## About
 [ACCESS](https://access-ci.org/) is an NSF-funded resource that can provide cloud computing for research and educational purposes. If you are an educator that wants to run the GL4U Amplicon bootcamp for your class, this page will help walk you through the process of requesting resources and then how to utilize them. If you have any questions or hit any problems, please don't hesitate to reach out to Mike.Lee@nasa.gov for help.
 
 The process is detailed below, but all that is required for submitting a request is filling out a form that includes:
 - A couple of paragraphs providing an overview of the purpose (here for educational purposes) and how ACCESS would be used
 - A CV of the submitting PI
+
+---
 
 ## Requesting resources
 
@@ -103,63 +107,6 @@ Log into [JetStream2](https://jetstream2.exosphere.app/exosphere/home), select t
   - move the slide to create as many instances as needed, if you need more than the max that can be created at one time, do this process in as many steps that are needed
   - click "Advanced Options", and click to "Assign a public IP address to this instance"
   - at the bottom is a "Boot Script", select the entire text and delete it, then replace it with the following:
-
-```
-#cloud-config
-users:
-  - default
-  - name: exouser
-    shell: /bin/bash
-    groups: sudo, admin
-    sudo: ['ALL=(ALL) NOPASSWD:ALL']{ssh-authorized-keys}
-  - name: gl4u
-    shell: /bin/bash
-    groups: users
-    lock_passwd: false
-    passwd: $1$V9O.SGtD$LqHZP91jT/Sjhax8kWSQF1
-ssh_pwauth: true
-package_update: true
-package_upgrade: {install-os-updates}
-packages:
-  - python3-virtualenv
-  - git{write-files}
-bootcmd:
-  # have this here and in runcmd so if shelved and restarted it should launch juypter again (here alone didn't work for me)
-  - sudo -u gl4u -H sh -c "bash /opt/jupyter-boot.sh"
-runcmd:
-  - sudo -u gl4u -H sh -c "bash /opt/jupyter-boot.sh"
-  # this is sourced here to set the R kernel to be findable by jupyter (haven't gotten it to work any other way yet...)
-  - sudo -u gl4u -H sh -c "bash -ic \". ~/.bashrc\""
-  - echo on > /proc/sys/kernel/printk_devkmsg || true  # Disable console rate limiting for distros that use kmsg
-  - sleep 1  # Ensures that console log output from any previous command completes before the following command begins
-  - >-
-    echo '{"status":"running", "epoch": '$(date '+%s')'000}' | tee --append /dev/console > /dev/kmsg || true
-  - chmod 640 /var/log/cloud-init-output.log
-  - {create-cluster-command}
-  - |-
-    (which virtualenv && virtualenv /opt/ansible-venv) || (which virtualenv-3 && virtualenv-3 /opt/ansible-venv) || python3 -m virtualenv /opt/ansible-venv
-    . /opt/ansible-venv/bin/activate
-    pip install ansible-core
-    ansible-pull --url "{instance-config-mgt-repo-url}" --checkout "{instance-config-mgt-repo-checkout}" --directory /opt/instance-config-mgt -i /opt/instance-config-mgt/ansible/hosts -e "{ansible-extra-vars}" /opt/instance-config-mgt/ansible/playbook.yml
-  - ANSIBLE_RETURN_CODE=$?
-  - if [ $ANSIBLE_RETURN_CODE -eq 0 ]; then STATUS="complete"; else STATUS="error"; fi
-  - sleep 1  # Ensures that console log output from any previous commands complete before the following command begins
-  - >-
-    echo '{"status":"'$STATUS'", "epoch": '$(date '+%s')'000}' | tee --append /dev/console > /dev/kmsg || true
-mount_default_fields: [None, None, "ext4", "user,exec,rw,auto,nofail,x-systemd.makefs,x-systemd.automount", "0", "2"]
-mounts:
-  - [ /dev/sdb, /media/volume/sdb ]
-  - [ /dev/sdc, /media/volume/sdc ]
-  - [ /dev/sdd, /media/volume/sdd ]
-  - [ /dev/sde, /media/volume/sde ]
-  - [ /dev/sdf, /media/volume/sdf ]
-  - [ /dev/vdb, /media/volume/vdb ]
-  - [ /dev/vdc, /media/volume/vdc ]
-  - [ /dev/vdd, /media/volume/vdd ]
-  - [ /dev/vde, /media/volume/vde ]
-  - [ /dev/vdf, /media/volume/vdf ]
-```
-
 
 ```
 #cloud-config
