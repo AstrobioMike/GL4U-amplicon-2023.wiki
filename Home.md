@@ -17,7 +17,7 @@ Regardless of the specific assay type you are interested in, it will be helpful 
 
 - Introductory notebooks
   - The introductory notebooks can be downloaded as a zip file by clicking ***here***.
-  - An environment to run the introductory can be created following the instructions in the assay-specific sections below, and they can also be run in this ***binder environment***.
+  - An environment to run the introductory notebooks can be created by following the instructions in the assay-specific sections below, and they can also be run in this ***binder environment***.
 
 ## Assay Types
 
