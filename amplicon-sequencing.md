@@ -30,7 +30,47 @@ The lecture and Jupyter notebooks are maintained at ***this github repository***
 
 ### Individual conda environment
 
-These training materials can be run on a typical laptop, and conda can be used as one way to set up the required environment as follows:
+These training materials can be run on a typical laptop, and [conda](https://docs.conda.io/en/latest/) can be used as one way to set up the required environment as follows.
+
+#### 1. Installing conda and mamba
+We recommend installing a Miniconda, Python3 version appropriate for your system. A walkthrough of doing this installation can be found [here](https://astrobiomike.github.io/unix/conda-intro#getting-and-installing-conda).
+
+Once conda is installed on your system, we recommend installing [mamba](https://github.com/mamba-org/mamba#mamba), as it generally allows for much faster conda installations:
+
+```bash
+conda install -n base -c conda-forge mamba
+```
+
+#### 2. Creating the environment for the GL4U amplicon sequencing notebooks
+With conda installed and active, this command will create the required environment for running the GL4U amplicon sequencing notebooks:
+
+```bash
+mamba create -n GL4U-amplicon -y -c conda-forge -c bioconda -c defaults jupyterlab=3.6.0 bash_kernel=0.9.0 \
+             r-irkernel=1.3.2 coreutils=9.1 r-base=4.1.3 r-tidyverse=1.3.2 r-vegan=2.6_4 r-dendextend=1.16.0 \
+             bioconductor-dada2=1.22.0 bioconductor-decipher=2.22.0 bioconductor-phyloseq=1.38.0 \
+             bioconductor-deseq2=1.34.0 fastqc=0.11.9 multiqc=1.12 jupyter_contrib_nbextensions=0.7.0
+```
+
+And after it finishes, the environment can be activated with the following:
+
+```bash
+conda activate GL4U-amplicon
+```
+
+#### 3. Downloading the notebooks and launching the Jupyter environment
+
+The following code block will move us to our home location and download the notebooks:
+
+```bash
+cd ~
+curl -LO [PENDING]
+```
+
+#### 4. Launching Jupyter Lab
+
+```bash
+jupyter lab
+```
 
 ---
 
